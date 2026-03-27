@@ -1,0 +1,12 @@
+---
+- name: Download balenaEtcher deb package
+  ansible.builtin.get_url:
+    url: "{{ balena_etcher_download_url }}"
+    dest: "{{ balena_etcher_deb_path }}"
+    mode: "0644"
+
+- name: Install balenaEtcher package
+  ansible.builtin.apt:
+    deb: "{{ balena_etcher_deb_path }}"
+    state: present
+    update_cache: true

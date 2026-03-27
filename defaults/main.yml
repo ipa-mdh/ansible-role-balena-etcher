@@ -1,0 +1,6 @@
+---
+balena_etcher_version: "2.1.4"
+balena_etcher_arch: "amd64"
+balena_etcher_deb_path: "/tmp/balena-etcher_{{ balena_etcher_version }}_{{ balena_etcher_arch }}.deb"
+balena_etcher_download_url: >-
+  https://github.com/balena-io/etcher/releases/download/v{{ balena_etcher_version }}/balena-etcher_{{ balena_etcher_version }}_{{ balena_etcher_arch }}.deb
